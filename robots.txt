@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jinricp365.github.io/hnwanrui-guide/sitemap.xml
